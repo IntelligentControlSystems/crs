@@ -21,7 +21,7 @@ The repository is organized into three main folders:
 - **Datasets**: Contains a pointer to the datasets used for nonlinear system identification and validation of the state estimators. 
 
 
-Visit the [Wiki](https://gitlab.ethz.ch/ics/crs/-/wikis/home) to learn more on how to start with Chronos and CRS.
+Visit the [documentation](https://intelligentcontrolsystems.github.io/crs/) to learn more on how to start with Chronos and CRS. It was exported from the former GitLab wiki; the sources are in [`docs/`](docs/).
 
 
 ## Citing 
@@ -30,14 +30,14 @@ If you use Chronos and/or CRS please cite:
 
 > [Andrea Carron, Sabrina Bodmer, Lukas Vogel,  Ren&eacute; Zurbr&uuml;ugg, David Helm, Rahel Rickenbach,  Simon Muntwiler, Jerome Sieber and  Melanie N. Zeilinger, "Chronos and CRS: Design of a miniature car-like robot and a software framework for single and multi-agent robotics and control," 2023 IEEE International Conference on Robotics and Automation (ICRA), London, United Kingdom, 2023, pp. 1371-1378](https://ieeexplore.ieee.org/abstract/document/10161434)
 
-> [Sabrina Bodmer, Lukas Vogel, Simon Muntwiler, Alexander Hansson, Tobias Bodewig, Jonas Wahlen, Melanie N. Zeilinger, and Andrea Carron, "Optimization-Based System Identification and Moving Horizon Estimation Using Low-Cost Sensors for a Miniature Car-Like Robot", ArXiv 2024](https://arxiv.org/pdf/2404.08362)
+> [Sabrina Bodmer, Lukas Vogel, Simon Muntwiler, Alexander Hansson, Tobias Bodewig, Jonas Wahlen, Melanie N. Zeilinger, and Andrea Carron, "Optimization-Based System Identification and Moving Horizon Estimation Using Low-Cost Sensors for a Miniature Car-Like Robot," 2024 IEEE 63rd Conference on Decision and Control (CDC), Milan, Italy, 2024, pp. 8465-8472](https://doi.org/10.1109/CDC56724.2024.10885987) ([preprint](https://arxiv.org/abs/2404.08362))
 
 
 ## Related projects
 
-> [Amon Lahr, Joshua Näf, Kim P. Wabersich, Jonathan Frey, Pascal Siehl, Andrea Carron, Moritz Diehl and  Melanie N. Zeilinger, "L4acados: Learning-based models for acados, applied to Gaussian process-based predictive control," ArXiv 2025](https://arxiv.org/abs/2411.19258)
+> [Amon Lahr, Joshua Näf, Kim P. Wabersich, Jonathan Frey, Pascal Siehl, Andrea Carron, Moritz Diehl and  Melanie N. Zeilinger, "L4acados: Learning-Based Models for acados, Applied to Gaussian Process-Based Predictive Control," IEEE Transactions on Control Systems Technology, vol. 34, no. 3, pp. 1091-1105, May 2026](https://doi.org/10.1109/TCST.2025.3638421) ([preprint](https://arxiv.org/abs/2411.19258))
 >
-> Code to run simulation experiments available [here](https://gitlab.ethz.ch/ics/crs/-/wikis/Ros-Controllers-Python-zoGPMPC).
+> Code to run simulation experiments available [here](https://intelligentcontrolsystems.github.io/crs/Ros-Controllers-Python-zoGPMPC/).
 
 ---
 
