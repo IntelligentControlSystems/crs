@@ -45,6 +45,10 @@ SUMMARY = re.compile(r"(<summary(?![^>]*\bmarkdown=)[^>]*>)", re.IGNORECASE)
 
 FENCE = re.compile(r"^\s*(```|~~~)")
 MATH_DELIM = re.compile(r"^\s*\$\$\s*$")
+# GitLab ends a line with a backslash to force a line break; Python-Markdown
+# wants two trailing spaces and otherwise prints the backslash. Only applied
+# outside code fences, where a trailing backslash is a shell continuation.
+HARD_BREAK = re.compile(r"(?<!\\)\\$")
 LIST_ITEM = re.compile(r"^(\s*)(?:[-*+]|\d{1,9}[.)])\s+\S")
 # GitLab accepts ```code``` as an inline span; Python-Markdown only knows `code`.
 INLINE_FENCE = re.compile(r"(?<!`)```([^`\n]+)```(?!`)")
@@ -66,12 +70,24 @@ UNWRAP_DEAD_LINKS = True
 _dead = []
 
 
+def _display(body):
+    r"""Wrap a display body in an environment when it uses \\ row breaks.
+
+    GitLab renders math with KaTeX, which breaks rows on \\ anywhere. MathJax
+    only does so inside an environment, and otherwise runs every row together
+    on one overflowing line."""
+    body = body.strip()
+    body = re.sub(r"\\\\\s*$", "", body).rstrip()
+    if "\\\\" in body and "\\begin{" not in body:
+        body = "\\begin{gathered}\n%s\n\\end{gathered}" % body
+    return "$$\n%s\n$$" % body
+
+
 def _math_inline(match):
     raw = match.group(1)
-    body = raw.strip()
     # GitLab also allows the inline form around an equation set off on its own
     # lines; that reads as display math, not a formula inside a sentence.
-    return "$$\n%s\n$$" % body if "\n" in raw else "$%s$" % body
+    return _display(raw) if "\n" in raw else "$%s$" % raw.strip()
 
 
 def _normalize_list_indent(markdown):
@@ -162,6 +178,7 @@ def _space_blocks(markdown):
             out.append("")
 
         if not fenced:
+            line = HARD_BREAK.sub("  ", line)
             if item:
                 in_list = True
             elif line.strip() and (indent == 0 or not prev.strip()):
@@ -171,7 +188,7 @@ def _space_blocks(markdown):
 
 
 def on_page_markdown(markdown, page, config, files, **kwargs):
-    markdown = MATH_BLOCK.sub(lambda m: "$$\n%s$$" % m.group(1), markdown)
+    markdown = MATH_BLOCK.sub(lambda m: _display(m.group(1)), markdown)
     markdown = MATH_INLINE.sub(_math_inline, markdown)
     markdown = MATH_DANGLING.sub(r"\1", markdown)
     markdown = DETAILS.sub(r'<details markdown="1"\1>', markdown)
