@@ -30,6 +30,10 @@ log = logging.getLogger("mkdocs.hooks.crs")
 # --- 1. math -----------------------------------------------------------------
 
 MATH_INLINE = re.compile(r"\$`(.+?)`\$", re.DOTALL)
+# GitLab authors write the sentence punctuation (or a hard-break backslash)
+# straight after the closing delimiter. A $$ block cannot carry it and would
+# stop being recognised as a delimiter, so it is dropped.
+MATH_DANGLING = re.compile(r"^([ \t]*\$\$)[ \t]*(?:\\|[.,;:])[ \t]*$", re.MULTILINE)
 MATH_BLOCK = re.compile(r"^[ \t]*```math[ \t]*\n(.*?)^[ \t]*```[ \t]*$", re.DOTALL | re.MULTILINE)
 
 # --- 2. collapsible sections -------------------------------------------------
@@ -40,6 +44,7 @@ SUMMARY = re.compile(r"(<summary(?![^>]*\bmarkdown=)[^>]*>)", re.IGNORECASE)
 # --- 3. links and images in raw HTML ----------------------------------------
 
 FENCE = re.compile(r"^\s*(```|~~~)")
+MATH_DELIM = re.compile(r"^\s*\$\$\s*$")
 LIST_ITEM = re.compile(r"^(\s*)(?:[-*+]|\d{1,9}[.)])\s+\S")
 # GitLab accepts ```code``` as an inline span; Python-Markdown only knows `code`.
 INLINE_FENCE = re.compile(r"(?<!`)```([^`\n]+)```(?!`)")
@@ -104,14 +109,14 @@ def _normalize_list_indent(markdown):
 
 
 def _space_blocks(markdown):
-    """GitLab starts a table, list or code fence straight after a paragraph
-    line; Python-Markdown needs a blank line first, or the block renders as
-    literal text (tables, fences) or gets swallowed into the paragraph
-    (lists). Blank lines are inserted only where the following block is no
-    more indented than the paragraph above it, so genuine list continuations
-    and indented code blocks are left alone."""
+    """GitLab starts a table, list, code fence or $$ display-math block
+    straight after a paragraph line; Python-Markdown needs a blank line first,
+    or the block renders as literal text (tables, fences, math) or gets
+    swallowed into the paragraph (lists). Blank lines are inserted only where
+    the following block is no more indented than the paragraph above it, so
+    genuine list continuations and indented code blocks are left alone."""
     lines = markdown.split("\n")
-    out, fenced, in_list = [], False, False
+    out, fenced, in_math, in_list = [], False, False, False
     for i, line in enumerate(lines):
         prev = out[-1] if out else ""
         item = LIST_ITEM.match(line)
@@ -120,6 +125,21 @@ def _space_blocks(markdown):
         # A block indented further than the paragraph above it is a list-item
         # continuation and already renders correctly; leave those untouched.
         detached = prev.strip() and indent <= prev_indent
+
+        if not fenced and MATH_DELIM.match(line):
+            # $$ has to open and close a block of its own for arithmatex to
+            # see it, so both delimiters need a blank line against prose.
+            if not in_math and detached:
+                out.append("")
+            in_math = not in_math
+            out.append(line)
+            continue
+        if in_math:
+            out.append(line)
+            continue
+        if prev.strip() and MATH_DELIM.match(prev) and line.strip():
+            out.append("")  # prose butted against the closing $$
+            prev = ""
 
         if FENCE.match(line):
             if not fenced and detached:
@@ -153,6 +173,7 @@ def _space_blocks(markdown):
 def on_page_markdown(markdown, page, config, files, **kwargs):
     markdown = MATH_BLOCK.sub(lambda m: "$$\n%s$$" % m.group(1), markdown)
     markdown = MATH_INLINE.sub(_math_inline, markdown)
+    markdown = MATH_DANGLING.sub(r"\1", markdown)
     markdown = DETAILS.sub(r'<details markdown="1"\1>', markdown)
     markdown = SUMMARY.sub(r'\1', markdown)
     markdown = _normalize_list_indent(markdown)
