@@ -33,9 +33,9 @@ jobs:
           cache-dependency-path: requirements-docs.txt
       - run: pip install -r requirements-docs.txt
       - run: mkdocs build
+      # Requires Pages to be enabled once under Settings > Pages,
+      # with Source set to "GitHub Actions".
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
