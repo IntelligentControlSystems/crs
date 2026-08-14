@@ -1,0 +1,9 @@
+# Extended Kalman Filter  
+Kalman filtering is a way of combining our measurements with knowledge on the car's behavior.
+In a prediction step, we predict where we expect the car to be in the next time step based on the previous car state, the applied control input, and the physical model of the car. In an update step, we compare the new measurement with our prediction and compute the most likely actual car state. The difference between normal and extended Kalman filtering is that extended Kalman filtering allows nonlinear dynamics, which is crucial in our application.
+
+The CRS EKF supports two different state transition models, the kinematic and the Pacejka model. In simulation, the EKF will automatically use the same car model as the model node. In hardware operation, it can be specified in the _run_single_car.launch_ file whether the EKF should be using the kinematic or the Pacejka model. For most applications, it is recommended to use the Pacejka model, since it is a more accurate depiction of reality. For the kinematic model, the EKF is using an Euler forward discretization of the state dynamics, wjereas or the Pacejka model, it is using an explicit Runge Kutta 4 discretization. 
+
+Two types of measurements are supported in the EKF. Vicon and IMU measurements. If a new measurement message is published to ROS, the EKF will do the full prediction-update routine for either type of measurement to estimate a cartesian car state. In the end, the cartesian estimate is converted with the curvilinear converter.
+
+The EKF estimator is not only more precise, but it also has a really small delay. Therefore, it should always be preferred over the low pass estimator.

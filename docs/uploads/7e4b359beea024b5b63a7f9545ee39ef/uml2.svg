@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="424px" preserveAspectRatio="none" style="width:654px;height:424px;background:#FFFFFF;" version="1.1" viewBox="0 0 654 424" width="654px" zoomAndPan="magnify"><defs/><g><g id="elem_vicon_bridge"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="174" x="21.5" y="7"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="92" x="62.5" y="21.9951">vicon_bridge</text><line style="stroke:#181818;stroke-width:0.5;" x1="22.5" x2="194.5" y1="27.2969" y2="27.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="162" x="27.5" y="44.292">package: vicon_bridge</text></g><g id="elem_wifi_com"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="145" x="36" y="373"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="63" x="77" y="387.9951">wifi_com</text><line style="stroke:#181818;stroke-width:0.5;" x1="37" x2="180" y1="393.2969" y2="393.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="133" x="42" y="410.292">package: wifi_com</text></g><g id="elem_controller_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="189" x="14" y="251"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="51.5" y="265.9951">controller_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="15" x2="202" y1="271.2969" y2="271.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="177" x="20" y="288.292">package: ros_estimators</text></g><g id="elem_car_track_visualizer_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="222" x="425.5" y="129"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183" x="445" y="143.9951">car_track_visualizer_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="426.5" x2="646.5" y1="149.2969" y2="149.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="210" x="431.5" y="166.292">package: car_track_visualizer</text></g><g id="elem_estimation_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="203" x="7" y="129"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="121" x="48" y="143.9951">estimation_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="209" y1="149.2969" y2="149.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="191" x="13" y="166.292">package: estimation_node</text></g><!--MD5=[67b912237d7025cf6507a098b4c87cf0]
+link vicon_bridge to estimation_node--><g id="link_vicon_bridge_estimation_node"><path codeLine="21" d="M108.5,52.231 C108.5,72.365 108.5,102.366 108.5,123.919 " fill="none" id="vicon_bridge-to-estimation_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="108.5,128.931,112.5,119.931,108.5,123.931,104.5,119.931,108.5,128.931" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="34" x="109.5" y="95.0669">vicon</text></g><!--MD5=[2638c6cf684fe7536b3759923958ead5]
+link controller_node to wifi_com--><g id="link_controller_node_wifi_com"><path codeLine="23" d="M108.5,296.231 C108.5,316.365 108.5,346.3661 108.5,367.9192 " fill="none" id="controller_node-to-wifi_com" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="108.5,372.9306,112.5,363.9306,108.5,367.9306,104.5,363.9306,108.5,372.9306" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="83" x="109.5" y="339.0669">control_input</text></g><!--MD5=[051bcad26c6efb338864ea6e4dadc7b4]
+link estimation_node to controller_node--><g id="link_estimation_node_controller_node"><path codeLine="25" d="M108.5,174.231 C108.5,194.365 108.5,224.366 108.5,245.919 " fill="none" id="estimation_node-to-controller_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="108.5,250.931,112.5,241.931,108.5,245.931,104.5,241.931,108.5,250.931" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="179" x="109.5" y="217.0669">estimation_node/best_state</text></g><!--MD5=[235a6020d21acebc526bd67e01697eff]
+link estimation_node to car_track_visualizer_node--><g id="link_estimation_node_car_track_visualizer_node"><path codeLine="27" d="M210.201,151.5 C273.33,151.5 354.65,151.5 420.315,151.5 " fill="none" id="estimation_node-to-car_track_visualizer_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="425.415,151.5,416.415,147.5,420.415,151.5,416.415,155.5,425.415,151.5" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="179" x="228.25" y="144.5669">estimation_node/best_state</text></g><!--MD5=[951ec063e6e25510d2c12e50541a0b68]
+@startuml
+object vicon_bridge { 
+ package: vicon_bridge
+}
+
+object wifi_com { 
+ package: wifi_com
+}
+
+object controller_node {
+ package: ros_estimators
+}
+
+object car_track_visualizer_node {
+ package: car_track_visualizer
+}
+
+object estimation_node {
+ package: estimation_node
+}
+
+vicon_bridge - -> estimation_node: vicon
+
+controller_node - -> wifi_com: control_input
+
+estimation_node - -> controller_node: estimation_node/best_state
+
+estimation_node -> car_track_visualizer_node: estimation_node/best_state
+@enduml
+
+PlantUML version 1.2022.6beta5(Unknown compile time)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

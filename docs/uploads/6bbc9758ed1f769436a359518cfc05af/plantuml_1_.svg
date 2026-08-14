@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="346px" preserveAspectRatio="none" style="width:1052px;height:346px;background:#FFFFFF;" version="1.1" viewBox="0 0 1052 346" width="1052px" zoomAndPan="magnify"><defs/><g><g id="elem_ros_simulator"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="180" x="26.52" y="15"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="92" x="70.52" y="29.9951">ros_simulator</text><line style="stroke:#181818;stroke-width:0.5;" x1="27.52" x2="205.52" y1="35.2969" y2="35.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="168" x="32.52" y="52.292">package: ros_simulators</text></g><g id="elem_controller_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="182" x="488.52" y="98"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108" x="525.52" y="112.9951">controller_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="489.52" x2="669.52" y1="118.2969" y2="118.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="170" x="494.52" y="135.292">package: ros_estimators</text></g><g id="elem_car_track_visualizer_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="212" x="238.52" y="173"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="175" x="257.02" y="187.9951">car_track_visualizer_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="239.52" x2="449.52" y1="193.2969" y2="193.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="200" x="244.52" y="210.292">package: car_track_visualizer</text></g><g id="elem_estimation_node"><rect fill="#F1F1F1" height="60.8906" style="stroke:#181818;stroke-width:0.5;" width="195" x="407.02" y="7"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115" x="447.02" y="21.9951">estimation_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="408.02" x2="601.02" y1="27.2969" y2="27.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183" x="413.02" y="44.292">package: estimation_node</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183" x="413.02" y="60.5889">package: estimation_node</text></g><g id="elem_crash_detector_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="227" x="818.02" y="15"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="147" x="858.02" y="29.9951">crash_detector_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="819.02" x2="1044.02" y1="35.2969" y2="35.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="215" x="824.02" y="52.292">package: crash_detector_node</text></g><g id="elem_backtracker_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="204" x="669.52" y="173"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="124" x="709.52" y="187.9951">backtracker_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="670.52" x2="872.52" y1="193.2969" y2="193.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="192" x="675.52" y="210.292">package: backtracker_node</text></g><g id="elem_input_filter_node"><rect fill="#F1F1F1" height="44.5938" style="stroke:#181818;stroke-width:0.5;" width="194" x="452.52" y="295"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114" x="492.52" y="309.9951">input_filter_node</text><line style="stroke:#181818;stroke-width:0.5;" x1="453.52" x2="645.52" y1="315.2969" y2="315.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="182" x="458.52" y="332.292">package: input_filter_node</text></g><!--MD5=[60c5f4fe3f38d32c987bb616ba9bfde5]
+link ros_simulator to estimation_node--><g id="link_ros_simulator_estimation_node"><path codeLine="30" d="M207,37.5 C265.26,37.5 341.14,37.5 401.69,37.5 " fill="none" id="ros_simulator-to-estimation_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="406.76,37.5,397.76,33.5,401.76,37.5,397.76,41.5,406.76,37.5" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="124" x="244.77" y="30.5669">ros_simulator/vicon</text></g><!--MD5=[051bcad26c6efb338864ea6e4dadc7b4]
+link estimation_node to controller_node--><g id="link_estimation_node_controller_node"><path codeLine="31" d="M532.02,68.2 C539.85,76.66 548.31,85.8 555.89,93.98 " fill="none" id="estimation_node-to-controller_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="559.54,97.92,556.3415,88.605,556.1356,94.2581,550.4824,94.0521,559.54,97.92" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[b02c48057d90b5575f72d74e0490ca6f]
+link ros_simulator to car_track_visualizer_node--><g id="link_ros_simulator_car_track_visualizer_node"><path codeLine="33" d="M112.41,60.18 C109.32,83.56 108.53,120.46 128.52,143 C136.22,151.68 184.43,163.58 233.35,173.76 " fill="none" id="ros_simulator-to-car_track_visualizer_node" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="238.39,174.8,230.3876,169.0587,233.4938,173.7865,228.766,176.8927,238.39,174.8" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="144" x="129.52" y="125.0669">ros_simulator/gt_state</text></g><!--MD5=[235a6020d21acebc526bd67e01697eff]
+link estimation_node to car_track_visualizer_node--><g id="link_estimation_node_car_track_visualizer_node"><path codeLine="34" d="M406.81,53.75 C357.23,63.69 304.38,78.47 289.52,98 C277.41,113.92 281.56,124.65 289.52,143 C293.81,152.9 301.05,161.77 308.89,169.24 " fill="none" id="estimation_node-to-car_track_visualizer_node" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="312.78,172.8,308.839,163.774,309.0907,169.4253,303.4394,169.6769,312.78,172.8" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="179" x="290.52" y="125.0669">estimation_node/best_state</text></g><!--MD5=[cd6f2a69d1ab03114d490cf582c8b516]
+link estimation_node to crash_detector_node--><g id="link_estimation_node_crash_detector_node"><path codeLine="36" d="M602.21,37.5 C664.84,37.5 746.52,37.5 812.86,37.5 " fill="none" id="estimation_node-to-crash_detector_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="818.02,37.5,809.02,33.5,813.02,37.5,809.02,41.5,818.02,37.5" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="179" x="620.52" y="30.5669">estimation_node/best_state</text></g><!--MD5=[c7ddc89d9f5294ab59ce9bc57e0ba173]
+link estimation_node to backtracker_node--><g id="link_estimation_node_backtracker_node"><path codeLine="37" d="M602.32,62.18 C626.43,70.92 651.14,82.59 671.52,98 C691.09,112.8 686.43,125.39 703.52,143 C712.81,152.57 723.97,161.78 734.55,169.7 " fill="none" id="estimation_node-to-backtracker_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="738.72,172.78,733.8514,164.2186,734.6962,169.8121,729.1027,170.6568,738.72,172.78" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="179" x="704.52" y="125.0669">estimation_node/best_state</text></g><!--MD5=[acb58c730d29d73b126c883e8b5f38d6]
+link controller_node to input_filter_node--><g id="link_controller_node_input_filter_node"><path codeLine="39" d="M573.39,143.16 C570.97,152.31 568.35,163.12 566.52,173 C559.06,213.41 554.19,260.86 551.64,289.79 " fill="none" id="controller_node-to-input_filter_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="551.2,294.98,555.9561,286.3556,551.6282,289.9984,547.9855,285.6705,551.2,294.98" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="83" x="567.52" y="200.0669">control_input</text></g><!--MD5=[b45c704351ac22fbb0d29d357e5de456]
+link crash_detector_node to backtracker_node--><g id="link_crash_detector_node_backtracker_node"><path codeLine="40" d="M928.53,60.39 C924.3,83.61 914.46,120.04 892.52,143 C881.44,154.59 867.33,163.7 852.69,170.81 " fill="none" id="crash_detector_node-to-backtracker_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="848.13,172.96,857.9764,172.7396,852.6525,170.8276,854.5645,165.5036,848.13,172.96" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="50" x="918.52" y="125.0669">collision</text></g><!--MD5=[2763bae7c563590fa0a4bdf4f447a250]
+link backtracker_node to input_filter_node--><g id="link_backtracker_node_input_filter_node"><path codeLine="42" d="M731.57,218.09 C692.95,238.97 634.52,270.56 594.33,292.28 " fill="none" id="backtracker_node-to-input_filter_node" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="589.52,294.88,599.3404,294.1312,593.9214,292.5078,595.5448,287.0889,589.52,294.88" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111" x="675.52" y="261.0669">emergency_input</text></g><!--MD5=[0db16b1984e4aa7bdd291f1198905929]
+link input_filter_node to ros_simulator--><g id="link_input_filter_node_ros_simulator"><path codeLine="43" d="M452.36,311.78 C320.42,303.11 95.17,279.49 44.52,218 C6,171.24 57.54,101.23 91.33,63.97 " fill="none" id="input_filter_node-to-ros_simulator" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="94.95,60.03,85.9082,63.9345,91.5604,63.7057,91.7892,69.3579,94.95,60.03" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="174" x="45.52" y="200.0669">ros_simulator/control_input</text></g><!--MD5=[93c9946c4014a9f10366162f7725a96b]
+@startuml
+object ros_simulator { 
+ package: ros_simulators
+}
+
+object controller_node {
+ package: ros_estimators
+}
+
+object car_track_visualizer_node {
+ package: car_track_visualizer
+}
+
+object estimation_node {
+ package: estimation_node
+}
+
+object crash_detector_node {
+ package: crash_detector_node
+}
+object backtracker_node {
+ package: backtracker_node
+}
+object input_filter_node {
+ package: input_filter_node
+}
+
+object estimation_node {
+ package: estimation_node
+}
+ros_simulator -> estimation_node: ros_simulator/vicon
+estimation_node -> controller_node: estimation_node/best_state
+
+ros_simulator ..> car_track_visualizer_node: ros_simulator/gt_state
+estimation_node ..> car_track_visualizer_node: estimation_node/best_state
+
+estimation_node -> crash_detector_node: estimation_node/best_state
+estimation_node -> backtracker_node: estimation_node/best_state
+
+controller_node -> input_filter_node: control_input
+crash_detector_node - -> backtracker_node: collision
+
+backtracker_node - -> input_filter_node: emergency_input
+input_filter_node -> ros_simulator: ros_simulator/control_input
+@enduml
+
+PlantUML version 1.2022.4(Sat Apr 09 13:29:17 UTC 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

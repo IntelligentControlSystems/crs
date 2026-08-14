@@ -1071,8 +1071,9 @@ dkms.conf
 *.uf2
 # Raspberry Pi Pico disassembler file
 *.dis
-# doxygen docs
-docs/** 
+# doxygen docs (generated output, see firmware/esp32/Doxyfile)
+firmware/esp32/docs/html/
+firmware/esp32/docs/latex/
 
 # Ignore all build files from ESP-IDF builds
 build/*
@@ -1083,4 +1084,11 @@ lib/esp-idf-tools/
 
 # Ignore debug logs
 debug.log
+
+# Documentation exported from the former GitLab wiki. Tracked in full; the broad
+# editor/build patterns above must not swallow page names or attachments.
+!/docs/**
+
+# MkDocs build output
+/site/
 
