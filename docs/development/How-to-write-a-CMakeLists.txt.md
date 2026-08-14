@@ -1,4 +1,4 @@
-Since we are using ROS and ROS uses the cmake build system, we have the (dis)pleasure of writing `CMakeLists.txt` for our packages :tada:. This wiki should provide a working example you can use for your packages and break down each of the steps
+Since we are using ROS and ROS uses the cmake build system, we have the (dis)pleasure of writing `CMakeLists.txt` for our packages :tada:. This page should provide a working example you can use for your packages and break down each of the steps
 
 ## Working Example
 We will use (a slightly modified version of) the `CMakeLists.txt` of `mpc_controller` as an example.

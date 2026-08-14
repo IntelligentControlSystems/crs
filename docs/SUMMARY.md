@@ -1,8 +1,8 @@
 # Documentation Index
 
-This page is the former GitLab wiki sidebar, kept as the table of contents for the exported documentation.
-
-The pages below were exported from the CRS wiki at `https://gitlab.ethz.ch/ics/crs/-/wikis/home` (August 2026). Wiki links were rewritten to relative paths; a handful of links that were already dead in the wiki are left untouched.
+Table of contents for the CRS documentation. It also defines the order of the
+navigation sidebar on the documentation site, which is generated from this file
+by `tools/summary_to_nav.py`.
 
 [Home](README.md)
 

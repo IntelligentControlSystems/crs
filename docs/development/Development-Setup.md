@@ -1,6 +1,6 @@
 The following contains a list of __necessary__ and _optional_ recommended tools to improve your CRS development experience. Make sure you first [install CRS on your machine](../getting_started/Installation.md).
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 ## Necessary Tools
 

@@ -1,6 +1,6 @@
 The Qualisys Motion Capture System is a high-precision motion capture system that is installed in the CRS lab at Technopark (PFA). It is used to provide high-quality pose and twist estimates for tracks, environment objects and agents.
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 
 ### Qualisys Track Manager (QTM)

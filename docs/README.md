@@ -8,15 +8,15 @@ The Control and Robotics Software (CRS), an advanced control software framework 
 
 CRS is built on top of the Robot Operating System (ROS) and primarily written in C++ and Python.
 
-This main page of the wiki explains the high-level idea behind CRS. More details can be found in other parts of the wiki.
+This page explains the high-level idea behind CRS. More details can be found in the other sections of the documentation.
 
-> **[Documentation index](SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](SUMMARY.md)** — full table of contents.
 
 ---
 
 # Getting Started
 
-To get started, check out the following sections of the wiki:
+To get started, check out the following sections:
 
 - [Installation](getting_started/Installation.md): Instructions on how to install CRS on your machine.
 - [First Steps](getting_started/First-Steps.md): A guide on how to run a simple experiment using CRS.

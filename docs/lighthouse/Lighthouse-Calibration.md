@@ -2,7 +2,7 @@ This page outlines how to calibrate the Lighthouse positioning system. _Calibrat
 
 Calibration can be performed using the `ros_lighthouse_calibration` package. The package contains a launch file that starts the calibration node.
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 ## Understanding Calibration
 

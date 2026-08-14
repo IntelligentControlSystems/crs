@@ -13,7 +13,7 @@ A number of steps are involved to run an experiment with the rocket. For guarant
 2. ssh into the RPi (if you need internet access you will need to ssh via ethernet cable and [share the laptop wifi with the pi](Rocket-GCS/Host-Laptop-Setup.md#setup-wifi-sharing)
 3. open a `tmux` session
 4. cd into crs-2.0 and execute `crs-docker run`
-5. pull code if necessary (you need a gitlab access token to pull from the repo) and build if applicable
+5. pull code if necessary (you need access to the repository) and build if applicable
 6. Make sure that qualisys is running
 7. `roslaunch crs_launch run_rocket.launch` if you just want to launch stuff. if you however want to also be able to visualize stuff on your laptop, follow [these instructions](Rocket-GCS/Host-Laptop-Setup.md#accessing-ros-topics-on-the-host)
 8. on the GCS Laptop, cd into `Desktop/emborocket/rockpara-joycon` and execute `source venv/bin/activate` and then run `python3 local.py`

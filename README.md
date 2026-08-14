@@ -21,7 +21,7 @@ The repository is organized into three main folders:
 - **Datasets**: Contains a pointer to the datasets used for nonlinear system identification and validation of the state estimators. 
 
 
-Visit the [documentation](https://intelligentcontrolsystems.github.io/crs/) to learn more on how to start with Chronos and CRS. It was exported from the former GitLab wiki; the sources are in [`docs/`](docs/).
+Visit the [documentation](https://intelligentcontrolsystems.github.io/crs/) to learn more on how to start with Chronos and CRS. The sources are in [`docs/`](docs/).
 
 
 ## Citing 

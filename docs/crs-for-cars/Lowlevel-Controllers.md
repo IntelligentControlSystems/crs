@@ -1,6 +1,6 @@
 This article details the low-level controllers that run on the Chronos RC car.
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 ## Steer Controller
 

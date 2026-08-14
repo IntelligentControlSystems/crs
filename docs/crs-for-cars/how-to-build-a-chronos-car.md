@@ -1,4 +1,4 @@
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 # What you need
 

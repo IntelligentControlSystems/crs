@@ -14,4 +14,4 @@ The bridge node then parses the data from the motion capture system's data struc
 
 ## Lighthouse
 
-The Lighthouse system does not rely on passive markers, but instead actively captures infrared sweeps on the car. Wiki pages outlines [how it works](lighthouse/Lighthouse-Overview.md) and [how to calibrate the setup](lighthouse/Lighthouse-Calibration.md).
+The Lighthouse system does not rely on passive markers, but instead actively captures infrared sweeps on the car. Separate pages outline [how it works](lighthouse/Lighthouse-Overview.md) and [how to calibrate the setup](lighthouse/Lighthouse-Calibration.md).

@@ -1,6 +1,6 @@
 A joystick can be used to manually steer the cars as opposed to an autonomous controller. Use the right trigger to accelerate, left trigger to reverse. The left joypad is used for the steering angle.
 
-> **[Documentation index](SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](SUMMARY.md)** — full table of contents.
 
 ## Requirements
 

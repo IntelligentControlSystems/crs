@@ -15,7 +15,7 @@ The Lighthouse system is a motion capture system that emits infrared light sweep
     </tr>
 </table>
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 ## Hardware Guide
 

@@ -1,6 +1,6 @@
 When figuring out issues with your code, it is always nice to have some tools available at hand!
 
-> **[Documentation index](../SUMMARY.md)** — full table of contents (this was the wiki sidebar).
+> **[Documentation index](../SUMMARY.md)** — full table of contents.
 
 ## Visual debugging inside the development container
 
